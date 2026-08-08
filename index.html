@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHAJITH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-outline" id="cursor-outline"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">
+      <div class="logo-badge">S</div>
+      <span class="logo-text">Shajith</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+    </div>
+    <div class="nav-right">
+      <a href="Shajith_Resume.pdf" class="nav-resume" target="_blank" title="View Resume">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </a>
+      <a href="#contact" class="nav-cta">
+        Contact
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12" />
+          <polyline points="12 5 19 12 12 19" />
+        </svg>
+      </a>
+      <div class="hamburger" id="burger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-content reveal">
+        <div class="hero-badge">AVAILABLE FOR OPPORTUNITIES</div>
+        <h1 class="hero-name">M Jailani<br><span>Shajith</span></h1>
+        <div class="hero-title-line">
+          <span class="hero-title" id="typewriter"></span><span class="cursor-blink">&nbsp;</span>
+          <div class="hero-divider"></div>
+        </div>
+        <p class="hero-desc">
+          Computer Science & Business Systems student experienced in <strong>Python, Data Analysis, Data Visualization,
+            and Backend Development</strong>.
+          Proficient in building RESTful APIs, managing database systems (PostgreSQL, MongoDB), and creating impactful
+          visual representations to drive data-informed decisions.
+          Highly interested in exploring the intersection of software engineering and <strong>Space Technology</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View My Work &gt;&gt;</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="hero-image-frame"></div>
+        <img src="Profile website.jpg" alt="Shajith" class="hero-image-img">
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">8.75</div>
+          <div class="stat-label">CGPA</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" style="font-size: 1.5rem;">B.Tech CSBS</div>
+          <div class="stat-label">Specialization</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" style="font-size: 1.5rem;">Data Science</div>
+          <div class="stat-label">Minor Degree</div>
+        </div>
+      </div>
+    </div>
+    <!-- decorative ECG SVG -->
+    <svg class="ecg-line" viewBox="0 0 360 160" width="360" height="160" fill="none">
+      <polyline points="0,80 40,80 55,30 70,130 85,80 120,80 135,60 150,100 165,80 360,80" stroke="#00e5c4"
+        stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./about_me.sh</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="about-card">
+            <div class="avatar-ring">
+              <img src="Profile website.jpg" alt="Shajith"
+                style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+            </div>
+            <div class="about-name-card">M Jailani Shajith</div>
+            <div class="about-role-card">DATA SCIENTIST</div>
+            <div class="about-meta">
+              <div class="meta-item">
+                <span class="meta-icon">📖</span>
+                <span>B.Tech CSBS, 2026</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">🎓</span>
+                <span>Minor Degree in Data Science</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">📊</span>
+                <span>Skilled in Statistics & Data Analysis</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">🏆</span>
+                <span>Won Multiple Data Science Hackathons</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">👥</span>
+                <span>Leadership & Management Skills</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>Computer Science and Business Systems</strong> undergraduate with a strong passion for solving
+            complex problems through code.
+          </p>
+          <p>
+            I am highly skilled in <strong>Data Analysis and Visualization tools</strong>, along with extensive
+            experience working with various <strong>Databases</strong>. My projects span diverse domains, including
+            building software websites leveraging <strong>Prompt Engineering and AI-assisted development (vibe
+              coding)</strong>.
+          </p>
+          <p>
+            From building a Real-Time Asteroid Monitoring System using NASA APIs to developing database-driven web
+            applications, I believe in writing efficient code and continuously learning new technologies to build
+            impactful software solutions.
+          </p>
+          <div class="highlight-box">
+            <p>
+              &gt;&gt; Seeking opportunities in <strong>Backend Development, Database Roles, Data Analysis, Prompt Engineering,
+                and Website Design</strong>.<br>
+              &gt;&gt; Available for internships & full-time roles.<br>
+              &gt;&gt; Available to work on freelance projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./skills.sh</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">PY</span>
+            <span class="skill-cat-name">Languages</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">R</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">SAS (Statistical Analysis)</span>
+          </div>
+        </div>
+
+        <!-- Databases & Backend -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">DB</span>
+            <span class="skill-cat-name">Databases & Backend</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL Server (SSMS)</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB (NoSQL)</span>
+            <span class="skill-tag">RESTful APIs</span>
+          </div>
+        </div>
+
+        <!-- Data Visualization -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">BI</span>
+            <span class="skill-cat-name">Data Visualization</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">Excel</span>
+            <span class="skill-tag">Grafana</span>
+          </div>
+        </div>
+
+        <!-- ML and DS Libraries -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠</span>
+            <span class="skill-cat-name">ML and DS Libraries</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">Matplotlib</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">Seaborn</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <span class="skill-cat-name">Tools</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git and GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Google Colab</span>
+          </div>
+        </div>
+
+        <!-- AI Skills -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <span class="skill-cat-name">AI Skills</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">AI Tools</span>
+            <span class="skill-tag">Antigravity</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="projects">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./projects.sh</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card project-featured reveal">
+          <div class="project-top">
+            <div class="project-num">PROJECT — 01</div>
+            <div class="project-title">Real-Time Asteroid Monitoring System</div>
+          </div>
+          <p class="project-desc">
+            Developed a system fetching real-time data from NASA’s NeoWs API to track Near-Earth Objects. Analyzed
+            critical parameters including velocity, diameter, and miss distance to assess risks. Designed a logic flow
+            to automatically flag and alert users about hazardous asteroid approaches.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NASA API</span>
+            <span class="stack-tag">Data Analysis</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status">
+              <div class="status-dot green"></div>
+              <span style="color: var(--text3); font-family: var(--font-mono); font-size: 0.65rem;">COMPLETED</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-num">PROJECT — 02</div>
+            <div class="project-title">Sentiment Analysis on College Life</div>
+          </div>
+          <p class="project-desc">
+            Conducted sentiment analysis on survey data to classify student feedback as positive, negative, or neutral.
+            Implemented tokenization and stopword removal techniques to preprocess textual data for accuracy. Visualized
+            results using a pie chart, revealing that 57% of students expressed positive sentiment.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">R</span>
+            <span class="stack-tag">Sentiment Libraries</span>
+            <span class="stack-tag">Data Visualization</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status">
+              <div class="status-dot green"></div>
+              <span style="color: var(--text3); font-family: var(--font-mono); font-size: 0.65rem;">COMPLETED</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-num">PROJECT — 03</div>
+            <div class="project-title">Exploratory Data Analysis on ISRO Missions</div>
+          </div>
+          <p class="project-desc">
+            Analyzed ISRO spacecraft mission data to identify historical trends in launch vehicles and orbit types.
+            Performed data cleaning and preprocessing to handle missing values effectively. Generated insights on
+            mission success rates using statistical visualizations.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">Pandas</span>
+            <span class="stack-tag">Seaborn</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status">
+              <div class="status-dot green"></div>
+              <span style="color: var(--text3); font-family: var(--font-mono); font-size: 0.65rem;">COMPLETED</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-num">PROJECT — 04</div>
+            <div class="project-title">Power BI Dashboards</div>
+          </div>
+          <p class="project-desc">
+            Created multiple interactive dashboards to analyze datasets across different domains. Designed
+            visualizations such as bar charts, pie charts, and KPI cards for effective data representation. Used
+            filters, slicers, and drill-down features to enhance user interactivity.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Power BI</span>
+            <span class="stack-tag">SQL</span>
+            <span class="stack-tag">Dashboards</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status">
+              <div class="status-dot green"></div>
+              <span style="color: var(--text3); font-family: var(--font-mono); font-size: 0.65rem;">COMPLETED</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-num">PROJECT — 05</div>
+            <div class="project-title">Australian Flights Dashboard</div>
+          </div>
+          <p class="project-desc">
+            An interactive, high-performance web dashboard designed to visualize historical airline traffic data across
+            Australia. Built using modern React tools, this project transforms raw CSV records into an intuitive,
+            filterable graphical interface with dynamic date filtering and interactive area, bar, and donut charts.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Data Visualization</span>
+            <span class="stack-tag">Prompt Engineering</span>
+            <span class="stack-tag">AI Tools</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-status">
+              <div class="status-dot green"></div>
+              <span style="color: var(--text3); font-family: var(--font-mono); font-size: 0.65rem;">COMPLETED</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./experience.sh</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="tl-header">
+            <div class="tl-period">DEC 2025 &ndash; MAY 2026</div>
+            <div class="tl-role">Backend Developer Intern</div>
+            <div class="tl-org">Colakin Pvt Ltd &middot; Remote</div>
+          </div>
+          <div class="tl-body">
+            <ul>
+              <li>Contributing to the development of backend modules, ensuring seamless data flow for web applications.
+              </li>
+              <li>Implementing RESTful APIs and optimizing database connections to enhance system performance.</li>
+              <li>Resolving functional bugs and improving code stability during testing and deployment phases.</li>
+              <li>Collaborating with senior developers to follow industry coding standards and SDLC best practices.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tl-tag">Backend Development</span>
+              <span class="tl-tag">RESTful APIs</span>
+              <span class="tl-tag">Database Optimization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="education">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <span class="section-tag">// 05</span>
+        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./education.sh</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="tl-header">
+            <div class="tl-period">2022 &ndash; 2026</div>
+            <div class="tl-role" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <span>B.Tech in Computer Science and Business Systems</span>
+              <span style="color: var(--cyan); font-size: 0.85em;">CGPA: 8.74</span>
+            </div>
+            <div class="tl-org">Francis Xavier Engineering College &middot; Tirunelveli, Tamil Nadu</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="tl-header">
+            <div class="tl-period">2023 &ndash; 2026</div>
+            <div class="tl-role" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <span>Minor Degree in Data Science</span>
+              <span style="color: var(--cyan); font-size: 0.85em;">CGPA: 9.5</span>
+            </div>
+            <div class="tl-org">Francis Xavier Engineering College &middot; Tirunelveli, Tamil Nadu</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="tl-header">
+            <div class="tl-period">2020 &ndash; 2022</div>
+            <div class="tl-role" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <span>HSC (12th Standard)</span>
+              <span style="color: var(--cyan); font-size: 0.85em;">Percentage: 83%</span>
+            </div>
+            <div class="tl-org">Paramakalyani Higher Secondary School &middot; Tenkasi, Tamil Nadu</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="tl-header">
+            <div class="tl-period">2019 &ndash; 2020</div>
+            <div class="tl-role" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <span>SSLC (10th Standard)</span>
+              <span style="color: var(--cyan); font-size: 0.85em;">Percentage: 95%</span>
+            </div>
+            <div class="tl-org">Good Shepherd Matriculation School &middot; Tenkasi, Tamil Nadu</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <span class="section-tag">// 06</span>
+        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./certifications.sh</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="cert-grid">
+        <a href="certificates/Python Cisco.jpg" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">PY</div>
+          <div class="cert-info">
+            <div class="cert-name">Python Essentials</div>
+            <div class="cert-issuer">Cisco</div>
+          </div>
+        </a>
+        <a href="certificates/Data Science udemy.jpg" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">DS</div>
+          <div class="cert-info">
+            <div class="cert-name">Python for Data Science & Machine Learning</div>
+            <div class="cert-issuer">Udemy</div>
+          </div>
+        </a>
+        <a href="certificates/Statistics Foundations Professional Certificate by Wolfram Research.jpg"
+          class="cert-card reveal" target="_blank">
+          <div class="cert-badge">ST</div>
+          <div class="cert-info">
+            <div class="cert-name">Statistics Foundations Professional</div>
+            <div class="cert-issuer">Wolfram Research</div>
+          </div>
+        </a>
+        <a href="certificates/SQL Data Analysis.jpg" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">SQL</div>
+          <div class="cert-info">
+            <div class="cert-name">SQL Server for Data Analysis</div>
+            <div class="cert-issuer">Alison</div>
+          </div>
+        </a>
+        <a href="certificates/Cyber Security Cisco.jpg" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">CS</div>
+          <div class="cert-info">
+            <div class="cert-name">Introduction to Cyber Security</div>
+            <div class="cert-issuer">Cisco</div>
+          </div>
+        </a>
+        <a href="#" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">AI</div>
+          <div class="cert-info">
+            <div class="cert-name">AIML for Geotag Analysis</div>
+            <div class="cert-issuer">ISRO</div>
+          </div>
+        </a>
+        <a href="certificates/HR Analytics NPTEL.jpg" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">HR</div>
+          <div class="cert-info">
+            <div class="cert-name">HR Analytics</div>
+            <div class="cert-issuer">NPTEL</div>
+          </div>
+        </a>
+        <a href="certificates/Cloud Computing NPTEL.jpg" class="cert-card reveal" target="_blank">
+          <div class="cert-badge">CC</div>
+          <div class="cert-info">
+            <div class="cert-name">Cloud Computing</div>
+            <div class="cert-issuer">NPTEL</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-wrap">
+      <div class="contact-wrap reveal">
+        <h2 class="contact-title">Let's <span>Connect</span></h2>
+        <p class="contact-sub">
+          Seeking a <strong>Data Analyst</strong> or <strong>AI Engineer</strong> role for 2026.
+          If you're hiring, collaborating, or just want to connect — I'd love to hear from you.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:shajithjailani056@gmail.com" class="contact-link">
+            <span class="cl-icon">✉</span> Email Me
+          </a>
+          <a href="https://www.linkedin.com/in/jailani-shajith-a48421263/" class="contact-link" target="_blank">
+            <span class="cl-icon" style="font-family: var(--font-head); font-weight:800; font-size:0.85rem;">in</span>
+            LinkedIn
+          </a>
+          <a href="https://github.com/Shajith-7" class="contact-link" target="_blank">
+            <span class="cl-icon" style="display:flex;align-items:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+            </span> GitHub
+          </a>
+          <a href="https://medium.com/@shajith07" class="contact-link" target="_blank">
+            <span class="cl-icon" style="font-family: var(--font-head); font-weight:800; font-size:0.85rem;">M</span>
+            Medium
+          </a>
+          <a href="https://wa.me/919360186920" class="contact-link" target="_blank">
+            <span class="cl-icon">💬</span> WhatsApp
+          </a>
+        </div>
+
+        <!-- TERMINAL CONTACT FORM -->
+        <div class="terminal-form reveal">
+          <div class="term-header">
+            <span class="term-title">shajith@data-lab:~</span>
+            <div class="term-dots">
+              <span class="dot-r"></span>
+              <span class="dot-y"></span>
+              <span class="dot-g"></span>
+            </div>
+          </div>
+          <div class="term-body">
+            <div class="term-cmd">python3 connect_with_shajith.py</div>
+            <div class="term-hint"># drop your details below — i'll get back to you soon!</div>
+            <form id="contactForm" onsubmit="submitForm(event)">
+              <input type="hidden" name="access_key" value="9be77711-2922-4aa3-b238-fa87ebb9307d">
+              <div class="term-field">
+                <span class="term-field-icon">👤</span>
+                <input type="text" id="cf-name" name="name" placeholder="Your Name" required autocomplete="off">
+              </div>
+              <div class="term-field">
+                <span class="term-field-icon">✉</span>
+                <input type="email" id="cf-email" name="email" placeholder="Your Email" required autocomplete="off">
+              </div>
+              <div class="term-field align-top">
+                <span class="term-field-icon">💬</span>
+                <textarea id="cf-msg" name="message" placeholder="Your message — hiring, collab, or just saying hi!"
+                  required></textarea>
+              </div>
+              <button type="submit" class="term-submit" id="termBtn">
+                &#10148; Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-divider"></div>
+        <div class="contact-direct">
+          Direct: <a href="mailto:shajithjailani056@gmail.com">shajithjailani056@gmail.com</a> &nbsp;·&nbsp; Tenkasi,
+          TN,
+          India
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-copy">
+      <div>Designed &amp; Built by <span>Shajith</span></div>
+      <div style="margin-top:0.3rem; font-size:0.65rem;">&copy; 2026 All Rights Reserved</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
