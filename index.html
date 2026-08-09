@@ -7,15 +7,34 @@
   <title>SHAJITH</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
-    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- CUSTOM CURSOR -->
-  <div class="cursor-dot" id="cursor-dot"></div>
-  <div class="cursor-outline" id="cursor-outline"></div>
+  <!-- DEEP SPACE BACKGROUND -->
+  <div class="space-background">
+    <canvas id="space-canvas"></canvas>
+    <div class="aurora-container">
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
+    </div>
+    <div class="celestial-body moon"></div>
+    <div class="celestial-body gas-giant">
+      <div class="gas-giant-ring"></div>
+    </div>
+    <div class="celestial-body distant-star"></div>
+  </div>
+
+  <!-- SPACESHIP CURSOR -->
+  <div class="spaceship-cursor" id="spaceship-cursor">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2L3 20L12 16L21 20L12 2Z" fill="var(--cyan)" stroke="var(--mint)" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M12 16V22" stroke="#ff003c" stroke-width="2" stroke-linecap="round" class="exhaust-flame"/>
+    </svg>
+  </div>
 
   <!-- NAV -->
   <nav>
@@ -114,7 +133,7 @@
     <div class="section-wrap">
       <div class="section-header reveal">
         <span class="section-tag">// 01</span>
-        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./about_me.sh</h2>
+        <h2 class="section-title"><span style="color:var(--cyan);">Mission_Control //</span> ABOUT</h2>
         <div class="section-line"></div>
       </div>
       <div class="about-grid">
@@ -184,7 +203,7 @@
     <div class="section-wrap">
       <div class="section-header reveal">
         <span class="section-tag">// 02</span>
-        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./skills.sh</h2>
+        <h2 class="section-title"><span style="color:var(--cyan);">System_Parameters //</span> SKILLS</h2>
         <div class="section-line"></div>
       </div>
 
@@ -281,7 +300,7 @@
     <div class="section-wrap">
       <div class="section-header reveal">
         <span class="section-tag">// 03</span>
-        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./projects.sh</h2>
+        <h2 class="section-title"><span style="color:var(--cyan);">Exploration_Logs //</span> PROJECTS</h2>
         <div class="section-line"></div>
       </div>
       <div class="projects-grid">
@@ -410,7 +429,7 @@
     <div class="section-wrap">
       <div class="section-header reveal">
         <span class="section-tag">// 04</span>
-        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./experience.sh</h2>
+        <h2 class="section-title"><span style="color:var(--cyan);">Flight_Records //</span> EXPERIENCE</h2>
         <div class="section-line"></div>
       </div>
       <div class="timeline">
@@ -445,7 +464,7 @@
     <div class="section-wrap">
       <div class="section-header reveal">
         <span class="section-tag">// 05</span>
-        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./education.sh</h2>
+        <h2 class="section-title"><span style="color:var(--cyan);">Training_Sims //</span> EDUCATION</h2>
         <div class="section-line"></div>
       </div>
       <div class="timeline">
@@ -507,7 +526,7 @@
     <div class="section-wrap">
       <div class="section-header reveal">
         <span class="section-tag">// 06</span>
-        <h2 class="section-title"><span style="color:var(--cyan);">root@shajith:~#</span> ./certifications.sh</h2>
+        <h2 class="section-title"><span style="color:var(--cyan);">Clearance_Levels //</span> CERTIFICATIONS</h2>
         <div class="section-line"></div>
       </div>
       <div class="cert-grid">
@@ -609,7 +628,7 @@
         <!-- TERMINAL CONTACT FORM -->
         <div class="terminal-form reveal">
           <div class="term-header">
-            <span class="term-title">shajith@data-lab:~</span>
+            <span class="term-title">Transmission_Link_Established</span>
             <div class="term-dots">
               <span class="dot-r"></span>
               <span class="dot-y"></span>
@@ -617,7 +636,7 @@
             </div>
           </div>
           <div class="term-body">
-            <div class="term-cmd">python3 connect_with_shajith.py</div>
+            <div class="term-cmd">establish_connection -t secure</div>
             <div class="term-hint"># drop your details below — i'll get back to you soon!</div>
             <form id="contactForm" onsubmit="submitForm(event)">
               <input type="hidden" name="access_key" value="9be77711-2922-4aa3-b238-fa87ebb9307d">
